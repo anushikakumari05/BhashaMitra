@@ -4,4 +4,3 @@ requests
 langdetect
 PyPDF2
 python-docx
-gunicorn
